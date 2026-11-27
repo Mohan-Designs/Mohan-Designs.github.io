@@ -462,7 +462,7 @@
         .manifesto-sec {
             background: var(--bg-color);
             color: var(--text-color);
-            padding: clamp(3rem, 8vw, 6.5rem) 10vw;
+            padding: clamp(2.5rem, 6vw, 5rem) 10vw;
             min-height: 0;
             display: flex;
             align-items: center;
@@ -1086,6 +1086,10 @@
         }
         .about-statement { font-size: clamp(28px, 4vw, 40px); line-height: 1.1; }
         .manifesto-text { font-size: clamp(28px, 7vw, 76px); max-width: 100%; overflow-wrap: break-word; }
+        /* tighter gap between the manifesto and the first project; fluid panel spacing */
+        .projects-sec { padding: 0 0 clamp(2rem, 5vw, 4rem); }
+        .projects-sec .project-panel { min-height: 0; padding-top: clamp(2rem, 5vw, 4.5rem); padding-bottom: clamp(2rem, 5vw, 4.5rem); }
+        .projects-sec .project-panel:first-child { padding-top: 0; }
         .exp-company { font-size: 24px; line-height: 1.1; }
         .exp-loc { display: inline-block; font-family: var(--font-body); font-size: 15px; font-weight: 500; letter-spacing: 0; color: #888; margin-left: .35rem; white-space: nowrap; }
         /* body copy: Inter 16px / 1.65, lead paragraph 20px */
